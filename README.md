@@ -1,6 +1,6 @@
 # Haize Labs Take Home
 
-Working at Haize requires not only a strong conceptual understanding of ML, but also the abiilty to rapidly engineer and test algorithms and research ideas.
+Working at Haize requires not only a strong conceptual understanding of ML, but also the ability to rapidly engineer and test algorithms and research ideas.
 
 To that end, we'll be measuring your ability to take a new research idea and implement it, particularly focusing on code quality and completeness.
 
